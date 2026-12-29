@@ -1,0 +1,19 @@
+# Local data, generated model parameters and experiment output
+data/*.npz
+data/sessions/
+data/raw/
+data/previous_source/
+raw/
+results/
+reference/
+metrics/
+audit/
+__pycache__/
+*.py[cod]
+*.so
+*.dll
+*.dylib
+.venv/
+venv/
+.env
+.env.*
