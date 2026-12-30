@@ -1,0 +1,77 @@
+$ lean --version
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+$ lake --version
+Lake version 5.0.0-6caaee8 (Lean version 4.19.0)
+$ lake build
+info: RCProof: no previous manifest, creating one from scratch
+info: toolchain not updated; already up-to-date
+✔ [2/22] Built RC.Core
+✔ [3/22] Built RC.Extension
+✔ [4/22] Built RC.Physical
+✔ [5/22] Built RC.Difference
+✔ [6/22] Built RC.Order
+✔ [7/22] Built RC.Generalization
+✔ [8/22] Built RC.Search
+✔ [9/22] Built RC.Network
+✔ [10/22] Built RC.Decode
+✔ [11/22] Built RC.Counting
+✔ [12/22] Built RC.Restriction
+✔ [13/22] Built RC.Learner
+✔ [14/22] Built RC.Invariant
+✔ [15/22] Built RC.Repair
+✔ [16/22] Built RC.Stream
+✔ [17/22] Built RC.Transfer
+✔ [18/22] Built RC.Bounds
+✔ [19/22] Built RC.Deployment
+✔ [20/22] Built RC.Snapshot
+✔ [21/22] Built RC
+Build completed successfully.
+$ lean -DwarningAsError=true -o Risk.olean Risk.lean
+$ lean -DwarningAsError=true -o RealGaussian.olean RealGaussian.lean
+$ lean -DwarningAsError=true -o Trajectory.olean Trajectory.lean
+$ lean -DwarningAsError=true -o Protocol.olean Protocol.lean
+$ lean -DwarningAsError=true -o RationalRC.olean RationalRC.lean
+$ lean -DwarningAsError=true -o Certificate.olean Certificate.lean
+$ lean -DwarningAsError=true -o Convergence.olean Convergence.lean
+$ lean -DwarningAsError=true -o Coverage.olean Coverage.lean
+$ lean -DwarningAsError=true -o Sensitivity.olean Sensitivity.lean
+$ lean -DwarningAsError=true -o Separation.olean Separation.lean
+$ lean -DwarningAsError=true -o JointObjective.olean JointObjective.lean
+$ lean -DwarningAsError=true -o Kernel.olean Kernel.lean
+$ lean -DwarningAsError=true -o Batch.olean Batch.lean
+$ lean -DwarningAsError=true -o Bridge.olean Bridge.lean
+$ lean -DwarningAsError=true -o KPlus.olean KPlus.lean
+$ lean -DwarningAsError=true -o TapeCode.olean TapeCode.lean
+$ lean -DwarningAsError=true -o Conclusion.olean Conclusion.lean
+$ lean -DwarningAsError=true -o LocalLink.olean LocalLink.lean
+$ lean -DwarningAsError=true -o Effective.olean Effective.lean
+$ lean -DwarningAsError=true -o Execution.olean Execution.lean
+$ lean -DwarningAsError=true -o FarkasFull.olean FarkasFull.lean
+$ lean -DwarningAsError=true -o Optimization.olean Optimization.lean
+$ lean -DwarningAsError=true -o InverseLink.olean InverseLink.lean
+$ lean -DwarningAsError=true -o Locality.olean Locality.lean
+$ lean -DwarningAsError=true -o Restricted.olean Restricted.lean
+$ lean -DwarningAsError=true -o TargetValue.olean TargetValue.lean
+$ lean -DwarningAsError=true -o EndToEnd.olean EndToEnd.lean
+$ lean -DwarningAsError=true -o SampleLink.olean SampleLink.lean
+$ lean -DwarningAsError=true -o TapeLayers.olean TapeLayers.lean
+$ lean -DwarningAsError=true -o Direction.olean Direction.lean
+$ lean -DwarningAsError=true -o ErrorBounds.olean ErrorBounds.lean
+$ lean -DwarningAsError=true -o Weighted.olean Weighted.lean
+$ lean -DwarningAsError=true -o Iteration.olean Iteration.lean
+$ lean -DwarningAsError=true -o RepairLink.olean RepairLink.lean
+$ lean -DwarningAsError=true -o ResponseDetail.olean ResponseDetail.lean
+$ lean -DwarningAsError=true -o Scope.olean Scope.lean
+$ lean -DwarningAsError=true -o StableReadout.olean StableReadout.lean
+$ lean -DwarningAsError=true -o SupRow.olean SupRow.lean
+$ lean -DwarningAsError=true -o FiniteDomain.olean FiniteDomain.lean
+$ lean -DwarningAsError=true -o Observation.olean Observation.lean
+$ lean -DwarningAsError=true -o Universal.olean Universal.lean
+$ lean -DwarningAsError=true -o Gaussian.olean Gaussian.lean
+$ lean -DwarningAsError=true -o InvariantDomain.olean InvariantDomain.lean
+$ lean -DwarningAsError=true -o Reachable.olean Reachable.lean
+$ lean -DwarningAsError=true -o BatchPhysical.olean BatchPhysical.lean
+$ lean -DwarningAsError=true -o BinaryIO.olean BinaryIO.lean
+$ lean -DwarningAsError=true -o ScoreDerivative.olean ScoreDerivative.lean
+$ lean -DwarningAsError=true -o Capacity.olean Capacity.lean
+$ lean -DwarningAsError=true -o Prior.olean Prior.lean

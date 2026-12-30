@@ -1,0 +1,24 @@
+$ lean -DwarningAsError=true --run Replay.lean Metrics
+MODULE_OK Metrics trust=0 checked=23 theorem_decls=18 excluded_compiler_aux=0
+KERNEL_OK RC.Metrics.accuracy.eq_1
+KERNEL_OK RC.Metrics.balance
+KERNEL_OK RC.Metrics.equal_counts_can_forget
+KERNEL_OK RC.Metrics.exact_difference
+KERNEL_OK RC.Metrics.forgot.eq_1
+KERNEL_OK RC.Metrics.max_error_iff
+KERNEL_OK RC.Metrics.mean_zero_iff
+KERNEL_OK RC.Metrics.no_loss
+KERNEL_OK RC.Metrics.no_loss._proof_1
+KERNEL_OK RC.Metrics.no_loss._proof_2
+KERNEL_OK RC.Metrics.paired_bounds
+KERNEL_OK RC.Metrics.perfect_iff
+KERNEL_OK RC.Metrics.recovered.eq_1
+KERNEL_OK RC.Metrics.same_metric_iff
+KERNEL_OK RC.Metrics.same_metric_iff._proof_1
+KERNEL_OK RC.Metrics.same_metric_iff._proof_2
+KERNEL_OK RC.Metrics.speed_iff
+KERNEL_OK RC.Metrics.unchanged_iff
+USES propext
+USES Quot.sound
+USES Classical.choice
+DONE Metrics

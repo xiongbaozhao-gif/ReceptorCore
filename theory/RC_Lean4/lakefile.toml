@@ -1,0 +1,7 @@
+name = "RCProof"
+version = "1.0.0"
+defaultTargets = ["RC"]
+moreLeanArgs = ["-DwarningAsError=true"]
+
+[[lean_lib]]
+name = "RC"

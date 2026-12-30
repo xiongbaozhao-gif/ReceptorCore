@@ -1,0 +1,12 @@
+PASS full
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+Proof modules including aggregate import: 69
+Proof source lines including comments, imports and whitespace: 11293
+Explicitly written theorem declarations matched to the kernel: 723
+Logical declarations checked in module replay: 2376
+Theorem declarations including Lean-generated ones: 1419
+Nonlogical compiler auxiliaries excluded by Lean.Replay: 1938
+Kernel trust level: 0
+Project logical axioms: 0
+Forbidden dependencies: 0
+Union of theorem axiom dependencies: Classical.choice, Quot.sound, propext

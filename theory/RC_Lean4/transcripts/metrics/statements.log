@@ -1,0 +1,31 @@
+$ lean -DwarningAsError=true Checks.lean
+RC.Metrics.balance {I : Type} [DecidableEq I] (P Q : Finset I) : (P \ Q).card + Q.card = (Q \ P).card + P.card
+'RC.Metrics.balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+RC.Metrics.paired_bounds {I : Type} [DecidableEq I] (P Q : Finset I) (hp : P.Nonempty) :
+  0 ≤ RC.Metrics.forgot P Q ∧ RC.Metrics.forgot P Q ≤ 1
+'RC.Metrics.paired_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+RC.Metrics.no_loss {I : Type} [DecidableEq I] (P Q : Finset I) (hp : P.Nonempty) : RC.Metrics.forgot P Q = 0 ↔ P ⊆ Q
+'RC.Metrics.no_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+RC.Metrics.exact_difference {I : Type} [DecidableEq I] (P Q : Finset I) {n : ℕ} (h : 0 < n) (hp : P.Nonempty) :
+  RC.Metrics.relativeDrop P Q n = RC.Metrics.forgot P Q - RC.Metrics.recovered P Q
+'RC.Metrics.exact_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+RC.Metrics.same_metric_iff {I : Type} [DecidableEq I] (P Q : Finset I) {n : ℕ} (h : 0 < n) (hp : P.Nonempty) :
+  RC.Metrics.relativeDrop P Q n = RC.Metrics.forgot P Q ↔ Q ⊆ P
+'RC.Metrics.same_metric_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+RC.Metrics.unchanged_iff {I : Type} [DecidableEq I] (P Q : Finset I) {n : ℕ} (h : 0 < n) (hp : P.Nonempty) :
+  RC.Metrics.relativeDrop P Q n = 0 ↔ (P \ Q).card = (Q \ P).card
+'RC.Metrics.unchanged_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+RC.Metrics.equal_counts_can_forget {I : Type} [DecidableEq I] (P Q : Finset I) {n : ℕ} (h : 0 < n) (hp : P.Nonempty)
+  (same : P.card = Q.card) (diff : P ≠ Q) : RC.Metrics.relativeDrop P Q n = 0 ∧ 0 < RC.Metrics.forgot P Q
+'RC.Metrics.equal_counts_can_forget' depends on axioms: [propext, Classical.choice, Quot.sound]
+RC.Metrics.mean_zero_iff {I J : Type} [DecidableEq I] (R : Finset J) (P Q : J → Finset I) (hr : R.Nonempty)
+  (hp : ∀ j ∈ R, (P j).Nonempty) : RC.Metrics.pairedMean R P Q = 0 ↔ ∀ j ∈ R, P j ⊆ Q j
+'RC.Metrics.mean_zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+RC.Metrics.perfect_iff {I : Type} (D P : Finset I) (hd : D.Nonempty) (h : P ⊆ D) :
+  RC.Metrics.accuracy P D.card = 1 ↔ P = D
+'RC.Metrics.perfect_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+RC.Metrics.max_error_iff {I : Type} (D : Finset I) (hd : D.Nonempty) (x y : I → ℝ) :
+  (D.sup' hd fun i => |x i - y i|) = 0 ↔ ∀ i ∈ D, x i = y i
+'RC.Metrics.max_error_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+RC.Metrics.speed_iff (reference current : ℝ) (hc : 0 < current) : 1 < reference / current ↔ current < reference
+'RC.Metrics.speed_iff' depends on axioms: [propext, Classical.choice, Quot.sound]

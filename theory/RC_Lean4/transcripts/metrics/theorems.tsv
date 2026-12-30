@@ -1,0 +1,12 @@
+source	line	declared_name	kernel_name	check
+Metrics/Metrics.lean	20	RC.Metrics.balance	RC.Metrics.balance	KERNEL_OK
+Metrics/Metrics.lean	24	RC.Metrics.paired_bounds	RC.Metrics.paired_bounds	KERNEL_OK
+Metrics/Metrics.lean	30	RC.Metrics.no_loss	RC.Metrics.no_loss	KERNEL_OK
+Metrics/Metrics.lean	35	RC.Metrics.exact_difference	RC.Metrics.exact_difference	KERNEL_OK
+Metrics/Metrics.lean	46	RC.Metrics.same_metric_iff	RC.Metrics.same_metric_iff	KERNEL_OK
+Metrics/Metrics.lean	52	RC.Metrics.unchanged_iff	RC.Metrics.unchanged_iff	KERNEL_OK
+Metrics/Metrics.lean	58	RC.Metrics.equal_counts_can_forget	RC.Metrics.equal_counts_can_forget	KERNEL_OK
+Metrics/Metrics.lean	68	RC.Metrics.mean_zero_iff	RC.Metrics.mean_zero_iff	KERNEL_OK
+Metrics/Metrics.lean	78	RC.Metrics.perfect_iff	RC.Metrics.perfect_iff	KERNEL_OK
+Metrics/Metrics.lean	85	RC.Metrics.max_error_iff	RC.Metrics.max_error_iff	KERNEL_OK
+Metrics/Metrics.lean	97	RC.Metrics.speed_iff	RC.Metrics.speed_iff	KERNEL_OK

@@ -1,0 +1,5 @@
+6144655fae984cc0e3b1ff7da032b0d64a0d16d712ab424588f0e55815907119  RC_联合学习_精简正文_可编辑版.docx  DOCX v6 · 核对基准
+a118b9f73f045068f561a83c0ce2d683cd0fff3df24a1a755e5b13d4d03b7a8e  RC_联合学习_精简正文_可编辑版.docx  DOCX v5 · 第2至4章与 v6 文字及公式文本一致
+0495b19414da5ed73229b3c525512b647b3d43bdc6937c068adac986044182e3  RC_联合学习_精简正文_LaTeX排版版.pdf  PDF v2 · 59 页，编号命题第 32 至 48 页
+079f428eeff673cfcc1b28a0c63894069e07eff8745b5ed30c46674c935842e4  RC1000_独立H与BPTT_配对实验报告.html  [R12] · 遗忘率定义及原始配对表
+59289c343055d176dd880a7c10b0eac4b1956226857ee11d2d6c89f30ad8dc83  RC1000_独立目标H降维推导与实测.md  [R13] · 求解器与计时复测
