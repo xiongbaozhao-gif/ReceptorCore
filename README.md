@@ -1,4 +1,4 @@
-# ReceptorCore-EMG
+# ReceptorCore
 
 **[受体核心：状态、参数与计算结构的联合学习](theory/RC-joint-learning.pdf)** · 2026 年 12 月 31 日形式化校订稿 · 81 页
 
