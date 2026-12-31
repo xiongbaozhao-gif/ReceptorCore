@@ -1,10 +1,10 @@
 [简体中文](README.md) · **English**
 
-# [ReceptorCore — Joint Learning of States, Parameters, and Computational Structure](RC-joint-learning.pdf)
+# [ReceptorCore — Joint Learning of States, Parameters, and Computational Structure](theory/RC-joint-learning-EN.pdf)
 
-**Main paper (in Chinese)** · Revised to align with the Lean proofs · December 31, 2026 · 81 pages
+**Main paper in English** · Translation of the December 31, 2026 revision · 64 pages
 
-**[Read the paper](RC-joint-learning.pdf)** · **[Download the PDF](https://github.com/xiongbaozhao-gif/ReceptorCore/raw/refs/heads/main/RC-joint-learning.pdf)**
+**[Read the English paper](theory/RC-joint-learning-EN.pdf)** · **[Download the English PDF](https://github.com/xiongbaozhao-gif/ReceptorCore/raw/refs/heads/main/theory/RC-joint-learning-EN.pdf)**
 
 Suppose the only feedback a recurrent network gets for each input sequence is the correct final answer. How can it learn what to remember at each step? Can the same computation account for several sequences? When their requirements conflict, should the network try a different internal trajectory, change a weight, or add a connection or a node?
 
@@ -16,7 +16,7 @@ Suppose the only feedback a recurrent network gets for each input sequence is th
   <em>Adapted from Figure 4. Several trajectories can yield the same answer. Which of them can the network actually produce?</em>
 </p>
 
-The introduction on p. 4 starts with a thought experiment. If we replaced neurons one by one with silicon components, which computational relationships would we have to preserve for the system to behave the same way after the same experiences? Algorithm 1 on p. 40 describes the learning procedure. The theoretical results begin on p. 41 and the experiments on p. 69.
+The introduction on p. 3 starts with a thought experiment. If we replaced neurons one by one with silicon components, which computational relationships would we have to preserve for the system to behave the same way after the same experiences? Algorithm 1 on p. 31 describes the learning procedure. The theoretical results begin on p. 33 and the experiments on p. 55.
 
 ## How RC computes
 
@@ -34,7 +34,7 @@ H_{t+1}=\mathrm{clip}\left(W H_t+P_E(H_t)u_t\right)
 
 ### How several nodes produce one output
 
-RC uses a **joint Gaussian readout across nodes and time**. A firing group can combine states from different ticks. In the example on p. 12, it reads node 2 from two ticks ago, node 5 from the preceding tick, and nodes 8 and 12 from the current tick. These coordinates form a vector $z_c$. Its squared Mahalanobis distance from the group center $\mu_c$ is
+RC uses a **joint Gaussian readout across nodes and time**. A firing group can combine states from different ticks. In the example on p. 9, it reads node 2 from two ticks ago, node 5 from the preceding tick, and nodes 8 and 12 from the current tick. These coordinates form a vector $z_c$. Its squared Mahalanobis distance from the group center $\mu_c$ is
 
 ```math
 q_c=(z_c-\mu_c)^\top\Sigma_c^{-1}(z_c-\mu_c)
@@ -52,11 +52,11 @@ Equation (2.4) combines the initial state, the recurrence at every tick, and the
 
 A trajectory might satisfy every readout condition yet be unreachable from the actual initial state under a single set of parameters. RC treats the target trajectory $H$ as a variable and checks both the output requirements and the network dynamics.
 
-Changing a weight affects the next tick directly. That change then propagates through later states. Accumulating these effects over time gives a local estimate of which directions are reachable and how large a parameter change each direction requires. A state closer to the firing center can cost more to reach. Pages 26–30 derive this measure and state when it applies.
+Changing a weight affects the next tick directly. That change then propagates through later states. Accumulating these effects over time gives a local estimate of which directions are reachable and how large a parameter change each direction requires. A state closer to the firing center can cost more to reach. Pages 20–23 derive this measure and state when it applies.
 
 ### 2. Solve for shared parameters across ticks
 
-A connection uses the same weight at every tick. The example on p. 24 shows why the constraints on a single weight $w$ must be solved together.
+A connection uses the same weight at every tick. The example on p. 19 shows why the constraints on a single weight $w$ must be solved together.
 
 | First tick | Second tick | Can one weight satisfy both? |
 | --- | --- | --- |
@@ -91,7 +91,7 @@ The solver explores candidate trajectories in a working copy. It includes the be
 
 ## How examples become reusable rules
 
-On pp. 56–57, the learner sees strings made of <code>a</code> and <code>b</code>. It receives just five final answers.
+On p. 44, the learner sees strings made of <code>a</code> and <code>b</code>. It receives just five final answers.
 
 | Input | Empty string | `a` | `aa` | `b` | `ab` |
 | --- | ---: | ---: | ---: | ---: | ---: |
@@ -118,28 +118,28 @@ What can a network compute? When can it learn that computation from final answer
 | When does learning generalize to all lengths? | Theorem 4.12 assumes a deterministic target with at most $K$ states, a common starting state, and an input domain containing all finite strings. Given correct final answers for **every** string from length 0 through $2K-2$, the RC implementation of a smallest consistent model answers correctly at every length. Theorem 4.13 gives a separate risk bound for independent, identically distributed samples. |
 | What does the learner retain after an update? | Theorem 4.14 concerns finite-state tasks with a common starting state. The learner receives every correct final answer, starting with the empty string and proceeding by length, then lexicographically within each length. Each accepted update preserves all known answers and uses the fewest behavioral states consistent with the evidence so far. Theorem 4.15 relates the approximation error of a continuous implementation to the readout margin. |
 
-The [mathematical appendix and supplements](theory/appendix.pdf) contain Appendices A–F and Supplements S1–S2. The [theorem index](theory/README.md#定理与源码) maps **15 theorems and one corollary** to pages in the paper and declarations in Lean. The [Lean 4 project](theory/RC_Lean4/) includes 70 mathematical modules, 734 explicit theorem and lemma declarations, and the original kernel logs. The [verification notes](theory/RC_Lean4/正文核对表.md) explain how the formal statements correspond to the paper. The appendix, index, and notes are in Chinese. The experimental data and floating-point implementations require separate verification.
+The [mathematical appendix and supplements](theory/appendix.pdf) contain Appendices A–F and Supplements S1–S2. The [theorem index](theory/README.md#定理与源码) maps **15 theorems and one corollary** to page numbers in both language editions and declarations in Lean. The [Lean 4 project](theory/RC_Lean4/) includes 70 mathematical modules, 734 explicit theorem and lemma declarations, and the original kernel logs. The [verification notes](theory/RC_Lean4/正文核对表.md) explain how the formal statements correspond to the paper. The appendix, index, and notes are in Chinese. The experimental data and floating-point implementations require separate verification.
 
 ## Experiments reported in the paper
 
-[Chapter 5](RC-joint-learning.pdf) reports the following results. In the question-answering experiments, a response counts as correct only if the network emits the entire target sequence, including the stop symbol, within the allotted ticks.
+[Chapter 5](theory/RC-joint-learning-EN.pdf) reports the following results. In the question-answering experiments, a response counts as correct only if the network emits the entire target sequence, including the stop symbol, within the allotted ticks.
 
 | Experiment | Observation |
 | --- | --- |
-| Target selection (p. 71) | With predecessor states fixed, accounting for compatibility with upstream states reduced the root mean square error between target and realized states from 0.20181 to 0.00339. |
-| Retaining earlier answers (p. 72) | A 1,000-node Chinese question-answering experiment used five paired runs with the same initial weights within each pair. After training on old and new questions together, the method that treats the target trajectory $H$ as an independent variable achieved 100% accuracy on old questions and 99.84% on new ones. Training only on new questions and dropping the constraints on old ones reduced accuracy on old questions to 54.40%. |
-| Unseen combinations (p. 73) | A 48-node network learned a shared one-dimensional shift from questions about quantities. It answered all 140 held-out questions correctly in each of five presentation orders, for 700 correct responses in 700 trials. |
-| General Chinese question answering (pp. 73–74) | On held-out quantity questions, the 10,000-node network improved from 304/700 complete answers (43.43%) to 356/700 (50.86%). |
+| Target selection (p. 56) | With predecessor states fixed, accounting for compatibility with upstream states reduced the root mean square error between target and realized states from 0.20181 to 0.00339. |
+| Retaining earlier answers (p. 57) | A 1,000-node Chinese question-answering experiment used five paired runs with the same initial weights within each pair. After training on old and new questions together, the method that treats the target trajectory $H$ as an independent variable achieved 100% accuracy on old questions and 99.84% on new ones. Training only on new questions and dropping the constraints on old ones reduced accuracy on old questions to 54.40%. |
+| Unseen combinations (pp. 57–58) | A 48-node network learned a shared one-dimensional shift from questions about quantities. It answered all 140 held-out questions correctly in each of five presentation orders, for 700 correct responses in 700 trials. |
+| General Chinese question answering (p. 58) | On held-out quantity questions, the 10,000-node network improved from 304/700 complete answers (43.43%) to 356/700 (50.86%). |
 
-**Changing the order of familiar questions and asking unseen questions test different abilities.** In the paired experiment on p. 72, the method that treats $H$ as an independent variable achieved 99.89% accuracy across 20 new orderings of familiar questions and 14.60% on 200 questions excluded from training. Interpreting these scores requires knowing which questions the learner saw and what changed at test time.
+**Changing the order of familiar questions and asking unseen questions test different abilities.** In the paired experiment on p. 57, the method that treats $H$ as an independent variable achieved 99.89% accuracy across 20 new orderings of familiar questions and 14.60% on 200 questions excluded from training. Interpreting these scores requires knowing which questions the learner saw and what changed at test time.
 
-[Return to the main paper](RC-joint-learning.pdf)
+[Return to the main paper](theory/RC-joint-learning-EN.pdf)
 
 ## Application example · Classifying continuous EMG signals
 
 Continuous electromyography (EMG) poses two demands. During movement, the correct class should win. During rest, the network should suppress unintended outputs. The two behaviors can be measured separately.
 
-**Section 5.8 simulates online adaptation using recorded signals.** On days 2–5 for participant S1 in NinaPro DB6, the system received feedback on 56 of 672 movement trials. Table 5.5 compares the original RC with a revised RC using a causal signal-quality front end. On the remaining 616 trials, correct responses rose from 204 to 220 and silent trials fell from 181 to 21. Wrong-class responses rose from 231 to 375. The system was silent on 160 fewer trials but answered correctly on only 16 more. This is why the evaluation also examines competition between classes and false activations at rest.
+**Section 5.8 (p. 60) simulates online adaptation using recorded signals.** On days 2–5 for participant S1 in NinaPro DB6, the system received feedback on 56 of 672 movement trials. Table 5.5 compares the original RC with a revised RC using a causal signal-quality front end. On the remaining 616 trials, correct responses rose from 204 to 220 and silent trials fell from 181 to 21. Wrong-class responses rose from 231 to 375. The system was silent on 160 fewer trials but answered correctly on only 16 more. This is why the evaluation also examines competition between classes and false activations at rest.
 
 **The code in the repository root tests classification across days with fixed weights.** It jointly fits the model using feedback from 168 movements on day 1 for the same participant. It then freezes the weights and compares eight input representations, including raw waveforms and four-band features, on 672 movements over the next four days. At each known movement endpoint, the model chooses one of seven classes. Each input representation is tested with three independent initializations, the original movement order, and five permutations. The training and scoring procedures differ from the online adaptation experiment in Table 5.5.
 
