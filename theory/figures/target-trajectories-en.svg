@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 350" width="760" height="350" role="img" aria-labelledby="title desc">
+  <title id="title">Three candidate trajectories for one output</title>
+  <desc id="desc">Three paths from one initial state end at different points inside the same Gaussian firing region. The dots mark successive time steps.</desc>
+  <rect width="760" height="350" fill="#fff"/>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <g transform="rotate(18 607 190)">
+      <ellipse cx="607" cy="190" rx="105" ry="129" fill="#f0f8f5" stroke="#359079" stroke-width="2.4" stroke-dasharray="7 7"/>
+      <ellipse cx="607" cy="190" rx="72" ry="88" fill="#e3f3ed" stroke="#b8dfd0" stroke-width="1.5"/>
+      <ellipse cx="607" cy="190" rx="38" ry="46" fill="#d4ece3" stroke="#a5d6c2" stroke-width="1.5"/>
+    </g>
+    <g fill="none" stroke-width="3.8">
+      <path d="M98 183 Q164 125 216 101 T348 76 C398 76 442 89 478 100 S549 119 595 122" stroke="#2867bc"/>
+      <path d="M98 183 C137 178 184 170 218 170 S309 194 349 194 S430 172 478 172 S580 201 659 185" stroke="#098366"/>
+      <path d="M98 183 Q162 238 216 266 T349 298 C387 298 442 283 478 273 S552 248 604 249" stroke="#b66810"/>
+    </g>
+    <g stroke="#fff" stroke-width="2.5">
+      <g fill="#2867bc">
+        <circle cx="216" cy="101" r="6.5"/><circle cx="348" cy="76" r="6.5"/><circle cx="478" cy="100" r="6.5"/><circle cx="595" cy="122" r="8.5"/>
+      </g>
+      <g fill="#098366">
+        <circle cx="218" cy="170" r="6.5"/><circle cx="349" cy="194" r="6.5"/><circle cx="478" cy="172" r="6.5"/><circle cx="659" cy="185" r="8.5"/>
+      </g>
+      <g fill="#b66810">
+        <circle cx="216" cy="266" r="6.5"/><circle cx="349" cy="298" r="6.5"/><circle cx="478" cy="273" r="6.5"/><circle cx="604" cy="249" r="8.5"/>
+      </g>
+      <circle cx="98" cy="183" r="9" fill="#263d56"/>
+    </g>
+    <g stroke="#768799" stroke-width="1.8">
+      <path d="M98 139 V164"/><path d="M607 42 V55"/>
+    </g>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="600" text-anchor="middle">
+    <text x="98" y="126" fill="#263d56">Initial state</text>
+    <text x="607" y="31" fill="#12674f">Gaussian target region</text>
+  </g>
+</svg>

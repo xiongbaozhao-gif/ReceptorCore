@@ -1,8 +1,10 @@
-# [受体核心：状态、参数与计算结构的联合学习](theory/RC-joint-learning.pdf)
+**简体中文** · [English](README_EN.md)
+
+# [受体核心：状态、参数与计算结构的联合学习](RC-joint-learning.pdf)
 
 **ReceptorCore（RC）论文正稿**　·　2026 年 12 月 31 日形式化校订版　·　81 页
 
-**[在线阅读正稿](theory/RC-joint-learning.pdf)**　·　**[下载正稿 PDF](https://github.com/xiongbaozhao-gif/ReceptorCore/raw/refs/heads/main/theory/RC-joint-learning.pdf)**　·　[数学证明与补充材料](theory/appendix.pdf)　·　[定理与 Lean 源码索引](theory/README.md)
+**[在线阅读正稿](RC-joint-learning.pdf)**　·　**[下载正稿 PDF](https://github.com/xiongbaozhao-gif/ReceptorCore/raw/refs/heads/main/RC-joint-learning.pdf)**
 
 只给循环网络每段输入的最终答案，它怎样学会在中间每一步保留必要的信息？多段经验能否共用同一套计算规则？当它们发生冲突时，应该换一条内部轨迹、调整权重，还是增加新的连接与节点？
 
@@ -116,11 +118,11 @@ q_c=(z_c-\mu_c)^\top\Sigma_c^{-1}(z_c-\mu_c)
 | 何时能推广到任意长度 | 定理 4.12 假定真实行为至多有 $K$ 个确定性状态、入口相同、所有有限输入词都合法。若准确终答覆盖长度从 0 到 $2K-2$ 的**全部**输入词，最小相容模型的 RC 实现对任意长度都正确。定理 4.13 另给出独立同分布抽样下的风险界。 |
 | 学新知识时能保留什么 | 定理 4.14 针对有限状态任务。从共同入口出发，自空串起按长度、同长度按字典序完整接收准确终答时，所给算法每次提交都保持已知答案，并达到当阶段最少行为状态数。定理 4.15 将连续实现的误差与读出裕量联系起来。 |
 
-[定理与源码索引](theory/README.md#定理与源码)列出 **15 条定理和 1 条推论**的正稿页码及对应 Lean 声明。[Lean 4 工程](theory/RC_Lean4/)包含 70 个数学模块、734 条显式定理及引理和原始内核记录。[正文核对表](theory/RC_Lean4/正文核对表.md)说明每个形式命题与正文的对应关系。实验数据和实际浮点程序需另行验证。
+[数学证明与补充材料](theory/appendix.pdf)收录附录 A–F 和补充材料 S1–S2。[定理与源码索引](theory/README.md#定理与源码)列出 **15 条定理和 1 条推论**的正稿页码及对应 Lean 声明。[Lean 4 工程](theory/RC_Lean4/)包含 70 个数学模块、734 条显式定理及引理和原始内核记录。[正文核对表](theory/RC_Lean4/正文核对表.md)说明每个形式命题与正文的对应关系。实验数据和实际浮点程序需另行验证。
 
 ## 正稿中的实验
 
-下列结果来自[正稿第 5 章](theory/RC-joint-learning.pdf)。问答实验按完整答案计分，要求在规定拍数内输出全部目标符号和停止标记。
+下列结果来自[正稿第 5 章](RC-joint-learning.pdf)。问答实验按完整答案计分，要求在规定拍数内输出全部目标符号和停止标记。
 
 | 实验 | 观察结果 |
 | --- | --- |
@@ -131,7 +133,7 @@ q_c=(z_c-\mu_c)^\top\Sigma_c^{-1}(z_c-\mu_c)
 
 **换题序与换题目是两种检验。** 在第 72 页的配对实验中，独立目标 $H$ 方法在 20 组新题序上的完整正确率为 99.89%，在 200 道从未训练的留出题上为 14.60%。解释泛化结果时，需要同时说明训练覆盖了什么，以及测试改变了什么。
 
-[返回论文正稿](theory/RC-joint-learning.pdf)　·　[附录 A–F 与补充材料 S1–S2](theory/appendix.pdf)　·　[12 月 29 日历史稿](RC循环动力系统学习理论_科学问题导向重构版.pdf)
+[返回论文正稿](RC-joint-learning.pdf)
 
 ## 应用案例 · 连续肌电信号分类
 

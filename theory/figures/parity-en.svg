@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 310" width="760" height="310" role="img" aria-labelledby="title desc">
+  <title id="title">A two-state machine for the parity of the number of a symbols</title>
+  <desc id="desc">Start in the even state with output zero. Each a switches between even and odd. Each b keeps the current state. The odd state outputs one.</desc>
+  <defs>
+    <marker id="slate" viewBox="0 0 12 12" markerWidth="13" markerHeight="13" refX="11" refY="6" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 12 6 0 12Z" fill="#465e77"/>
+    </marker>
+    <marker id="toOdd" viewBox="0 0 12 12" markerWidth="13" markerHeight="13" refX="11" refY="6" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 12 6 0 12Z" fill="#138361"/>
+    </marker>
+    <marker id="toEven" viewBox="0 0 12 12" markerWidth="13" markerHeight="13" refX="11" refY="6" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 12 6 0 12Z" fill="#2867bc"/>
+    </marker>
+  </defs>
+  <rect width="760" height="310" fill="white"/>
+  <circle cx="221" cy="165" r="61" fill="#f2f7fd" stroke="#2867bc" stroke-width="3.5"/>
+  <circle cx="558" cy="165" r="61" fill="#eff9f5" stroke="#138361" stroke-width="3.5"/>
+  <g fill="none" stroke="#465e77" stroke-width="3.5" stroke-linecap="round">
+    <path d="M45 165 H153" marker-end="url(#slate)"/>
+    <path d="M186 111 C109 -5 333 -5 256 111" marker-end="url(#slate)"/>
+    <path d="M523 111 C446 -5 670 -5 593 111" marker-end="url(#slate)"/>
+    <path d="M279 137 Q389 67 500 137" stroke="#138361" marker-end="url(#toOdd)"/>
+    <path d="M500 193 Q389 263 279 193" stroke="#2867bc" marker-end="url(#toEven)"/>
+  </g>
+  <g text-anchor="middle" font-family="Arial, Helvetica, sans-serif">
+    <text x="96" y="148" font-size="23" fill="#334c65">Start</text>
+    <g font-size="43" font-weight="600">
+      <text x="221" y="180" fill="#20599f">0</text>
+      <text x="558" y="180" fill="#0c7456">1</text>
+    </g>
+    <g font-size="25" font-weight="600">
+      <text x="221" y="278" fill="#20599f">Even</text>
+      <text x="558" y="278" fill="#0c7456">Odd</text>
+    </g>
+    <g font-family="Georgia, 'Times New Roman', serif" font-size="32" font-style="italic" fill="#263d56">
+      <text x="221" y="73">b</text>
+      <text x="558" y="73">b</text>
+      <text x="389" y="83">a</text>
+      <text x="389" y="263">a</text>
+    </g>
+  </g>
+</svg>
