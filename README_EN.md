@@ -25,12 +25,12 @@ The introduction on p. 4 starts with a thought experiment. If we replaced neuron
 Each node stores a continuous state between −1 and 1. The vector $H_t$ collects the node states at tick *t*. One **tick** is a synchronous update of the entire network. Equation (2.1) defines the update.
 
 ```math
-H_{t+1}=\operatorname{clip}\bigl(W H_t+P_E(H_t)u_t\bigr)
+H_{t+1}=\mathrm{clip}\left(W H_t+P_E(H_t)u_t\right)
 ```
 
 - **Internal propagation.** The matrix $W$ describes the directed connections. Each node reads the state from the preceding tick, so a signal takes two ticks to traverse two consecutive edges.
 - **Input.** The current input $u_t$ enters the network through the matrix $P_E(H_t)$. This matrix depends on the internal state, so the same input can have different effects depending on what came before.
-- **State update.** The function $\operatorname{clip}$ clips each coordinate to $[-1,1]$. During continuous operation, the network carries its current state into the next example.
+- **State update.** The function $\mathrm{clip}$ clips each coordinate to $[-1,1]$. During continuous operation, the network carries its current state into the next example.
 
 ### How several nodes produce one output
 
