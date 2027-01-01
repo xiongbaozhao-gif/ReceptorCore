@@ -122,7 +122,9 @@ What can a network compute? When can it learn that computation from final answer
 
 The [theorem and source code index](theory/README_EN.md#theorems-and-source-code) lists **15 theorems and one corollary** with page numbers in both editions and links to the Lean declarations. The [manuscript verification checklist](theory/RC_Lean4/MANUSCRIPT_CHECKLIST_EN.md) explains the assumptions, proof steps, and scope of all 37 review entries.
 
-The [Lean 4 project](theory/RC_Lean4/) includes 70 mathematical modules, 734 explicit theorem and lemma declarations, and the original kernel logs. Experimental data and floating-point implementations require separate verification.
+The [Lean 4 project guide](theory/RC_Lean4/README_EN.md) explains how to replay the checks and read the original kernel logs for 734 explicit theorems and lemmas across 70 mathematical modules. Experimental data and floating-point implementations require separate verification.
+
+The [offline review table](theory/coverage-EN.html) pairs manuscript excerpts and equations with Lean definitions and proofs. Save [the English HTML file](https://github.com/xiongbaozhao-gif/ReceptorCore/raw/refs/heads/main/theory/coverage-EN.html) as `coverage-EN.html` and open it in a browser to search all 37 entries offline.
 
 ## Experiments reported in the paper
 

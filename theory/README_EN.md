@@ -20,7 +20,7 @@ Chapter 2 defines the states and firing rules. Chapter 3 covers the search for t
 
 ## Theorems and source code
 
-[Mathematical Proofs and Supplementary Material](appendix-EN.pdf) · [Chinese appendix](appendix.pdf) · [Manuscript verification checklist](RC_Lean4/MANUSCRIPT_CHECKLIST_EN.md) · [Lean 4 project](RC_Lean4/)
+[Mathematical Proofs and Supplementary Material](appendix-EN.pdf) · [Chinese appendix](appendix.pdf) · [Manuscript verification checklist](RC_Lean4/MANUSCRIPT_CHECKLIST_EN.md) · [Lean 4 project guide](RC_Lean4/README_EN.md) · [Offline review table](coverage-EN.html)
 
 The English paper (64 pages) translates the Chinese revision of December 31, 2026 (81 pages), which incorporates the formal proof review. Both editions use the same section, equation, theorem, figure, and table numbers. The **original** page numbers in the verification records refer to the earlier 59-page LaTeX manuscript.
 
@@ -47,7 +47,7 @@ Select a result number to see its assumptions and proof in the checklist. The la
 
 ## How to check a proof
 
-The [manuscript verification checklist](RC_Lean4/MANUSCRIPT_CHECKLIST_EN.md) explains the assumptions and scope of each result. Download the [offline review table](coverage.html) and open it in a browser to compare passages in the original manuscript with formal statements and proofs. The [project guide](RC_Lean4/README.md) describes the verification environment and commands. The offline table and project guide are in Chinese.
+The [manuscript verification checklist](RC_Lean4/MANUSCRIPT_CHECKLIST_EN.md) explains the assumptions and scope of each result. Save [the English offline review table](https://github.com/xiongbaozhao-gif/ReceptorCore/raw/refs/heads/main/theory/coverage-EN.html) as `coverage-EN.html` and open it in a browser. Expand an entry to compare the original and revised passages, where available, with Lean definitions, statements, and proofs. The [project guide](RC_Lean4/README_EN.md) describes the verification environment and commands.
 
 The original Lean 4.19.0 records cover [723 explicit declarations in the main project](RC_Lean4/transcripts/full/PASS.txt) and [11 in the evaluation metrics module](RC_Lean4/transcripts/metrics/PASS.txt). For this release, we compared the source files, checksum manifests, and existing kernel records. We did not rerun Lean or the training experiments.
 

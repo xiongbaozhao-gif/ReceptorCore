@@ -34,7 +34,7 @@ The key declarations in each entry are a guide to the proof. The [complete decla
 
 ### Replaying the checks
 
-From the Lean project directory, run both checks in sequence with the following command. Replace the example path with the root of the prepared mathlib4 project. See the [project guide](README.md) for the environment and setup.
+From the Lean project directory, run both checks in sequence with the following command. Replace the example path with the root of the prepared mathlib4 project. See the [project guide](README_EN.md) for the environment and setup.
 
 ```bash
 python3 verify_all.py --mathlib /path/to/mathlib4 --jobs 3
