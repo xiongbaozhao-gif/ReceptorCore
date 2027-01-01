@@ -120,7 +120,9 @@ What can a network compute? When can it learn that computation from final answer
 
 [Mathematical Proofs and Supplementary Material](theory/appendix-EN.pdf) is the English translation of the December 29, 2026 edition. Appendices A–F give the derivations and proofs. Supplement S1 covers implementation and computational complexity (p. 58). Supplement S2 reports eight experiments and relates their results to the theoretical claims (p. 63).
 
-The [theorem index](theory/README.md#定理与源码) maps **15 theorems and one corollary** to page numbers in both language editions and declarations in Lean. The [Lean 4 project](theory/RC_Lean4/) includes 70 mathematical modules, 734 explicit theorem and lemma declarations, and the original kernel logs. The [verification notes](theory/RC_Lean4/正文核对表.md) explain how the formal statements correspond to the paper. The index and verification notes are in Chinese. The experimental data and floating-point implementations require separate verification.
+The [theorem and source code index](theory/README_EN.md#theorems-and-source-code) lists **15 theorems and one corollary** with page numbers in both editions and links to the Lean declarations. The [manuscript verification checklist](theory/RC_Lean4/MANUSCRIPT_CHECKLIST_EN.md) explains the assumptions, proof steps, and scope of all 37 review entries.
+
+The [Lean 4 project](theory/RC_Lean4/) includes 70 mathematical modules, 734 explicit theorem and lemma declarations, and the original kernel logs. Experimental data and floating-point implementations require separate verification.
 
 ## Experiments reported in the paper
 
